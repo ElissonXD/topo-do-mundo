@@ -344,8 +344,6 @@ editor_draw_limits = true
 editor_draw_drag_margin = true
 script = ExtResource("2_qs0h8")
 players_parent = NodePath("../Jogadores")
-min_zoom = 1.0
-maximum_margin_per_player = 50.0
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=919988284]
 position = Vector2(35, 98)
@@ -385,24 +383,6 @@ position = Vector2(1130, 492)
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2039428875]
 script = SubResource("GDScript_ovyys")
 
-[node name="items" type="HBoxContainer" parent="CanvasLayer" unique_id=1390492214]
-offset_left = 199.0
-offset_top = 87.0
-offset_right = 1116.0
-offset_bottom = 87.0
-size_flags_horizontal = 4
-size_flags_vertical = 4
-theme_override_constants/separation = 250
-
-[node name="players" type="HBoxContainer" parent="CanvasLayer" unique_id=758889202]
-offset_left = 115.0
-offset_top = 536.0
-offset_right = 865.0
-offset_bottom = 536.0
-size_flags_horizontal = 4
-size_flags_vertical = 4
-theme_override_constants/separation = 250
-
 [node name="RoundResults" parent="CanvasLayer" unique_id=1131514644 instance=ExtResource("9_pcf16")]
 visible = false
 offset_left = 103.0
@@ -416,11 +396,41 @@ timer_display = NodePath("../../RoundManager/Timer2")
 
 [node name="round_timer" parent="CanvasLayer" unique_id=1722227797 node_paths=PackedStringArray("display_timer") groups=["Game_Timer"] instance=ExtResource("11_183dl")]
 visible = false
-offset_left = 971.0
-offset_top = 27.0
-offset_right = 971.0
-offset_bottom = 27.0
+anchor_left = 0.813
+anchor_top = 0.042000003
+anchor_right = 0.87100005
+anchor_bottom = 0.055000003
+offset_left = 0.4239502
+offset_top = -0.21600151
+offset_right = 66.08789
+offset_bottom = 44.496
 display_timer = NodePath("../../RoundManager/Timer")
+
+[node name="items" type="HBoxContainer" parent="CanvasLayer" unique_id=633819741]
+anchors_preset = -1
+anchor_left = 0.17300001
+anchor_top = 0.134
+anchor_right = 0.96900004
+anchor_bottom = 0.134
+offset_left = -0.29600525
+offset_top = 0.16799927
+offset_right = -0.28808594
+offset_bottom = 0.16799927
+size_flags_vertical = 4
+theme_override_constants/separation = 250
+
+[node name="players" type="HBoxContainer" parent="CanvasLayer" unique_id=2128837683]
+anchors_preset = -1
+anchor_left = 0.1
+anchor_top = 0.827
+anchor_right = 0.75100005
+anchor_bottom = 0.827
+offset_left = -0.20000458
+offset_top = 0.104003906
+offset_right = -0.15203857
+offset_bottom = 0.104003906
+size_flags_vertical = 4
+theme_override_constants/separation = 250
 
 [node name="Entities" type="Node" parent="." unique_id=461710596]
 
